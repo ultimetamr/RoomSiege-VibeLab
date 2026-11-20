@@ -1,21 +1,23 @@
 {
   "schema": 1,
   "source_repository": "https://github.com/ultimetamr/RoomSiege",
-  "source_commit": "f3640c87e0cdda76a4fe822a73843da8c34e320d",
+  "source_commit": "608f5b016f59da0286f3f8eda7ab8cfaa5bd8d63",
   "unity_version": "6000.6.8f1",
   "unity_configuration": "Release",
   "gradle_version": "8.11.1",
   "android_gradle_plugin": "8.10.1",
   "application_id": "com.roomsiege.mr",
-  "unity_export_apk_sha256": "97597d76c4d5ae7acd5aeed4714b7a15023145ad10d3ec512b0ce77dd9b659de",
+  "version_name": "0.1.1",
+  "version_code": 2,
+  "unity_export_apk_sha256": "9e90a57823f349c73e509ceea70644770fba40b5039494574968ec3d3f0d6cb1",
   "critical_files": [
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/lib_burst_generated.so",
-      "sha256": "a837b00b1a0cdf4ca912ab3cfefb7587fe772796db04f4b09b3e3e2ac60cc17f"
+      "sha256": "b83018aecc1815ecf6ad4a9a0ef008841200db97370711f630c3262111ec96bd"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so",
-      "sha256": "27bfaa053e08db33bfb18b516599dd8b9e3e5cc38db0d496fe932fb89ee4bfa8"
+      "sha256": "434038f61364aeedc825d5f292fa7a3f6642107e62dc6ccae93b7101c27c902e"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libmain.so",
@@ -39,7 +41,7 @@
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so",
-      "sha256": "b4fb43cb596651fd0eff99171ea0711d7c2cfd32f8b4368147f63f54743ddf60"
+      "sha256": "aed89fbe1f8d0e738d75fa7288eb4315cc7bbc705aef2fb1bb148a62c21330b5"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libUnityOpenXR.so",
@@ -47,12 +49,13 @@
     },
     {
       "path": "unityLibrary/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat",
-      "sha256": "cd7f11dbacb2842085b217a4b34fe5c61ac2706d74b41100a9559e86198c5f0b"
+      "sha256": "c69b30818dbff0f0c71893a4c3057726af79cda80976c1c60e75d813dee6f71a"
     },
     {
       "path": "launcher/src/main/res/mipmap-mdpi/app_icon.png",
       "sha256": "37afeec0d74c03c00ea53bd30bfe5262f065ceb2cde6926fcd3ee8f4ca040e4e"
     }
   ],
-  "submission_tooling_commit": "f99a07131a63330eabd99941dd0f0f5c4b3dd56f"
+  "assets_verified_against_apk": 380,
+  "artifact_origin": "Successfully built Unity Gradle intermediates; compiled IL2CPP library, metadata and all game assets matched the delivered 0.1.1 APK. Native plugin inputs retain their original symbols."
 }

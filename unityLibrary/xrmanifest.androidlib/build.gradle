@@ -9,7 +9,6 @@ android {
     namespace "com.UnityTechnologies.XR.Manifest"
     compileSdk 36
     buildToolsVersion "36.0.0"
-    buildToolsVersion "36.0.0"
 
     defaultConfig {
         minSdk 29

@@ -8,6 +8,8 @@
 
 Vibe Lab 中填写本仓库 URL 与完整 40 位 Commit ID，构建目录为仓库根目录。不要选择只有 `Assets/Packages/ProjectSettings` 的 Unity 源码仓库执行 Gradle。
 
+**版本 0.1.1（2026-11-20）**：同步源码提交 `608f5b016f59da0286f3f8eda7ab8cfaa5bd8d63` 的实际游戏库、场景和资源，包含空间抓取、固定面板、战斗特效及配乐优化。此源码提交仅用于追溯，不能填入本仓库的 Commit ID；平台须填写本仓库 main 分支的实际提交。保留已绑定仓库，无需更换项目。
+
 ```sh
 gradle --no-daemon --console=plain assembleRelease
 ```
@@ -17,7 +19,7 @@ gradle --no-daemon --console=plain assembleRelease
 - Unity **6000.6.8f1**，Release，IL2CPP，ARM64。
 - Android Gradle Plugin **8.10.1**，Gradle **8.11.1**，Java **17**。
 - Android compile/target SDK **36**，Build Tools **36.0.0**，min SDK **29**。
-- 应用包名 **com.roomsiege.mr**；版本 **0.1.0**，versionCode **1**，平台可覆盖构建号。
+- 应用包名 **com.roomsiege.mr**；版本 **0.1.1**，versionCode **2**，平台可覆盖构建号。
 - 自定义 RoomSiege 图标；作品提交图标为 `Docs/Media/RoomSiege-Icon-1024.png`。
 
 选择 AGP 8.10.1 是为了匹配当前云端日志中的 Gradle 8.11.1，同时支持 API 36。版本依据：https://developer.android.com/build/releases/past-releases/agp-8-10-0-release-notes 。使用与 Unity 导出一致的 Build Tools 36.0.0，未绑定开发机的路径。

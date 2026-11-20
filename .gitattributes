@@ -3,3 +3,4 @@
 *.aar binary
 *.jar binary
 *.png binary
+unityLibrary/src/main/assets/** binary
