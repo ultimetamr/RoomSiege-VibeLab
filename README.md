@@ -28,10 +28,10 @@ The repository root is the exported Gradle project. It includes `launcher`, `uni
 | Application ID | `com.roomsiege.mr` |
 | Version | 0.1.1, versionCode 2 |
 
-Run the release build with a compatible Android SDK, NDK, and Java 17 installation.
+The checked-in Gradle Wrapper pins Gradle 9.3.1, which is required by Android Gradle Plugin 9.1.1. Use a compatible Android SDK, NDK, and Java 17 installation for local builds.
 
 ```sh
-gradle --no-daemon --console=plain :launcher:assembleRelease
+./gradlew --no-daemon --console=plain :launcher:assembleRelease
 ```
 
 The APK is written to `launcher/build/outputs/apk/release/launcher-release.apk`. Local build outputs and `local.properties` are ignored and are not committed. The Unity template's local Release configuration uses the standard Android debug signing key for build validation. Vibe Lab should perform its cloud packaging and signing workflow for submission.
