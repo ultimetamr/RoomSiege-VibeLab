@@ -1,12 +1,13 @@
 {
   "schema": 1,
   "source_repository": "https://github.com/ultimetamr/RoomSiege",
-  "source_commit": "c83038a109aee49e3808703233e06e95ae337849",
+  "source_commit": "a25e1b1a1ed3ee7c8640956c3e7ec85654b853ab",
   "unity_version": "6000.6.11f1",
   "unity_configuration": "Release",
   "gradle_version": "9.3.1",
   "android_gradle_plugin": "9.1.1",
-  "application_id": "com.roomsiege.mr",
+  "application_id": "com.ultimetamr.roomsiege.vibelab",
+  "reference_unity_application_id": "com.roomsiege.mr",
   "version_name": "0.1.1",
   "version_code": 2,
   "critical_files": [
@@ -52,7 +53,7 @@
     }
   ],
   "reference_unity_build_apk_sha256": "71c2fb37d1db8c7e4d02672943ed7c8c6a8d2310cb4886e2dc3e2abbd7bf99e9",
-  "artifact_origin": "Unity 6.6.11f1 Gradle export for the latest RoomSiege main source state. The gameplay content comes from d8454da and the Unity version update is recorded at 316f923. Release APK assembled from this export with Gradle 9.3.1.",
+  "artifact_origin": "Unity 6.6.11f1 Gradle export for the latest RoomSiege main source state. The gameplay content comes from d8454da and the Unity version update is recorded at 316f923. The reference Unity APK used com.roomsiege.mr. The Vibe Lab launcher applicationId was changed to com.ultimetamr.roomsiege.vibelab after PICO reported a package ID collision. The renamed APK still requires a fresh build and validation.",
   "unity_content_commit": "d8454daeb482492f53aefc1d501150265b137bfb",
   "unity_version_update_commit": "316f9236fa2e0e6d8a7782fe7a41bf2fe3a9e53f"
 }

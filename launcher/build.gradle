@@ -8,7 +8,7 @@ dependencies {
 }
 
 android {
-    namespace "com.roomsiege.mr"
+    namespace "com.ultimetamr.roomsiege.vibelab"
     ndkVersion "27.2.12479018"
     compileSdk 36
     buildToolsVersion "36.0.0"
@@ -19,7 +19,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.roomsiege.mr"
+        applicationId "com.ultimetamr.roomsiege.vibelab"
         versionName "0.1.1"
         minSdk 29
         targetSdk 36

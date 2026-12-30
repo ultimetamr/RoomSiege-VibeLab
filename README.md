@@ -25,10 +25,12 @@ The repository root is the exported Gradle project. It includes `launcher`, `uni
 | Minimum SDK | 29 |
 | NDK | 27.2.12479018 |
 | ABI | arm64-v8a |
-| Application ID | `com.roomsiege.mr` |
+| Application ID | `com.ultimetamr.roomsiege.vibelab` |
 | Version | 0.1.1, versionCode 2 |
 
 The checked-in Gradle Wrapper pins Gradle 9.3.1, which is required by Android Gradle Plugin 9.1.1. Use a compatible Android SDK, NDK, and Java 17 installation for local builds.
+
+The application ID was changed from `com.roomsiege.mr` after PICO Vibe Lab reported a package collision. `Validation/build-validation.json` records a successful build of the previous ID and does not validate this renamed package. Run a fresh build before distributing it.
 
 ```sh
 ./gradlew --no-daemon --console=plain :launcher:assembleRelease
