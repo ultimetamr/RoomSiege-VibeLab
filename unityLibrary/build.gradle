@@ -16,6 +16,7 @@ dependencies {
 
 android {
     namespace "com.unity3d.player"
+    ndkVersion "27.2.12479018"
     compileSdk 36
     buildToolsVersion "36.0.0"
 
@@ -50,9 +51,3 @@ android {
         }
     }
 }
-
-
-
-android.sourceSets.main.jni.srcDirs = []
-
-android.packaging.jniLibs.keepDebugSymbols += ['**/*.so']

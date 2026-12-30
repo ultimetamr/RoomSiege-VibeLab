@@ -1,27 +1,22 @@
 {
   "schema": 1,
   "source_repository": "https://github.com/ultimetamr/RoomSiege",
-  "source_commit": "608f5b016f59da0286f3f8eda7ab8cfaa5bd8d63",
-  "unity_version": "6000.6.8f1",
+  "source_commit": "c83038a109aee49e3808703233e06e95ae337849",
+  "unity_version": "6000.6.11f1",
   "unity_configuration": "Release",
-  "gradle_version": "8.11.1",
-  "android_gradle_plugin": "8.10.1",
+  "gradle_version": "9.3.1",
+  "android_gradle_plugin": "9.1.1",
   "application_id": "com.roomsiege.mr",
   "version_name": "0.1.1",
   "version_code": 2,
-  "unity_export_apk_sha256": "9e90a57823f349c73e509ceea70644770fba40b5039494574968ec3d3f0d6cb1",
   "critical_files": [
     {
-      "path": "unityLibrary/src/main/jniLibs/arm64-v8a/lib_burst_generated.so",
-      "sha256": "b83018aecc1815ecf6ad4a9a0ef008841200db97370711f630c3262111ec96bd"
-    },
-    {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so",
-      "sha256": "434038f61364aeedc825d5f292fa7a3f6642107e62dc6ccae93b7101c27c902e"
+      "sha256": "f431abb45dc236b1b6607753ddae01369a023fc195323faa217b8486c1f39875"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libmain.so",
-      "sha256": "ecdd925d76c840d319b32cafa2f466d226c69259ca63a0f2414004e5d835a433"
+      "sha256": "3f3a107af7904cf7c85987e40ea97c1117f204f1eb45c41f09bbbb3b99583e12"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libPicoAmbisonicDecoder.so",
@@ -41,7 +36,7 @@
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so",
-      "sha256": "aed89fbe1f8d0e738d75fa7288eb4315cc7bbc705aef2fb1bb148a62c21330b5"
+      "sha256": "48114bc779c07b51e1962206bb482af0fe7370858c0c118fbbfba44150ab36bc"
     },
     {
       "path": "unityLibrary/src/main/jniLibs/arm64-v8a/libUnityOpenXR.so",
@@ -49,13 +44,15 @@
     },
     {
       "path": "unityLibrary/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat",
-      "sha256": "c69b30818dbff0f0c71893a4c3057726af79cda80976c1c60e75d813dee6f71a"
+      "sha256": "b1fb79dbc89942d7a532f9d4cd0dc078f0866eee9e5fb4eaf20b8193dd5b1c67"
     },
     {
       "path": "launcher/src/main/res/mipmap-mdpi/app_icon.png",
       "sha256": "37afeec0d74c03c00ea53bd30bfe5262f065ceb2cde6926fcd3ee8f4ca040e4e"
     }
   ],
-  "assets_verified_against_apk": 380,
-  "artifact_origin": "Successfully built Unity Gradle intermediates; compiled IL2CPP library, metadata and all game assets matched the delivered 0.1.1 APK. Native plugin inputs retain their original symbols."
+  "reference_unity_build_apk_sha256": "71c2fb37d1db8c7e4d02672943ed7c8c6a8d2310cb4886e2dc3e2abbd7bf99e9",
+  "artifact_origin": "Unity 6.6.11f1 Gradle export for the latest RoomSiege main source state. The gameplay content comes from d8454da and the Unity version update is recorded at 316f923. Release APK assembled from this export with Gradle 9.3.1.",
+  "unity_content_commit": "d8454daeb482492f53aefc1d501150265b137bfb",
+  "unity_version_update_commit": "316f9236fa2e0e6d8a7782fe7a41bf2fe3a9e53f"
 }

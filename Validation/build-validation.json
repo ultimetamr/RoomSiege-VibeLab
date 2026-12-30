@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-20",
-  "gradle": "8.11.1",
-  "agp": "8.10.1",
+  "date": "2026-12-30",
+  "gradle": "9.3.1",
+  "agp": "9.1.1",
   "java": "17",
-  "command": "gradle --no-daemon --console=plain assembleRelease --stacktrace",
+  "command": "gradle --no-daemon --console=plain :launcher:assembleRelease",
   "result": "BUILD SUCCESSFUL",
   "application_id": "com.roomsiege.mr",
   "version_name": "0.1.1",
@@ -13,39 +13,20 @@
   "abi": [
     "arm64-v8a"
   ],
-  "apk_sha256": "8b3f03920f9786ef16672c64f4a27b0be9f2652dabf350dff94a72d43e307cc3",
-  "apk_bytes": 67268088,
+  "apk_sha256": "5fabb297f23558493bc29da83eaccebe3614be97e04bd47de9ef9fdd652cece4",
+  "apk_bytes": 63159412,
   "signature_v2_verified": true,
-  "certificate_sha256": "8910eae53a1af2e19feb716f1f397604f1ccb47e71bdf43f3603120c7fe22c1e",
+  "certificate_sha256": "e11a46f9020d3eb1fe9046cff0ec280f03c065d12afe748abc451377137cac31",
   "zipalign_16kb_verified": true,
-  "custom_icon_verified": true,
-  "critical_runtime_hashes_verified": 11,
-  "assets_verified": 380,
-  "source_commit": "608f5b016f59da0286f3f8eda7ab8cfaa5bd8d63",
-  "native_libraries": [
-    "lib/arm64-v8a/libCameraRenderingPlugin.so",
-    "lib/arm64-v8a/libPICO_TOBAPI.so",
-    "lib/arm64-v8a/libPicoAmbisonicDecoder.so",
-    "lib/arm64-v8a/libPicoAudioRouter.so",
-    "lib/arm64-v8a/libPicoAudioSDKUnityNativePlugin.so",
-    "lib/arm64-v8a/libPicoSpatializer.so",
-    "lib/arm64-v8a/libPxrPlatform.so",
-    "lib/arm64-v8a/libUnityOpenXR.so",
-    "lib/arm64-v8a/lib_burst_generated.so",
-    "lib/arm64-v8a/libil2cpp.so",
-    "lib/arm64-v8a/libmain.so",
-    "lib/arm64-v8a/libopenxr_loader.so",
-    "lib/arm64-v8a/libpvrcapturelib.so",
-    "lib/arm64-v8a/libpxrplatformloader.so",
-    "lib/arm64-v8a/libpxrplatformloader4j.so",
-    "lib/arm64-v8a/libtobservice.so",
-    "lib/arm64-v8a/libunity.so"
-  ],
-  "compiled_scene_present": true,
+  "critical_runtime_hashes_verified": 10,
+  "source_commit": "c83038a109aee49e3808703233e06e95ae337849",
   "cloud_job_run": false,
   "new_device_playtest": false,
   "notes": [
-    "Source repository commit is provenance only. Submission must use a commit belonging to RoomSiege-VibeLab.",
-    "Existing PICO audio ELF alignment limitations remain unchanged; ZIP alignment verification is recorded separately."
-  ]
+    "Local Release APK is signed with the standard Android debug certificate from the Unity template. The APK itself is not committed.",
+    "The local Unity NDK is outside the SDK and was resolved through ignored local.properties. The committed Gradle files specify NDK 27.2.12479018 without a machine-specific path.",
+    "The APK ZIP alignment check passed. Existing PICO native libraries retain the previously documented ELF page-alignment caveat.",
+    "No PICO Vibe Lab cloud job or new-device playtest was run as part of this update."
+  ],
+  "unity_content_commit": "d8454daeb482492f53aefc1d501150265b137bfb"
 }
